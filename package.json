@@ -45,7 +45,7 @@
     "node": ">= 0.10"
   },
   "dependencies": {
-    "node-fetch": "^1.5.0",
+    "node-fetch": "^3.3.2",
     "source-map-support": "^0.4.0"
   },
   "devDependencies": {
@@ -56,7 +56,7 @@
     "fetch-mock": "^4.3.1",
     "istanbul": "^0.4.3",
     "mocha": "^2.4.5",
-    "mockery": "^1.4.1",
+    "mockery": "^2.1.0",
     "semistandard": "*",
     "snazzy": "^3.0.0"
   }
